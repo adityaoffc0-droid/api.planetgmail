@@ -1,0 +1,6 @@
+{
+  "name": "email-api",
+  "dependencies": {
+    "nodemailer": "^6.9.8"
+  }
+}
